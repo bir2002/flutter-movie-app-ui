@@ -1,6 +1,6 @@
 # movia
 
-A new Flutter project.
+this is a flutter movie app
 
 ## Getting Started
 
